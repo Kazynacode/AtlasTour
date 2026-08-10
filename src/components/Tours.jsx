@@ -37,6 +37,13 @@ const TOURS_DATA = [
     priceMax: 1690000,
     image: 'https://images.unsplash.com/photo-1513635269975-59663e0ca1ad?q=80&w=600&auto=format&fit=crop',
     keywords: ['великобритания', 'ұлыбритания', 'лондон', 'англия', 'шотландия', 'эдинбург', 'манчестер', 'ливерпуль', 'weeknd', 'ariana']
+  },
+  {
+    id: 'south-europe',
+    priceMin: 1500000,
+    priceMax: 1700000,
+    image: 'https://images.unsplash.com/photo-1552832230-c0197dd311b5?q=80&w=600&auto=format&fit=crop',
+    keywords: ['европа', 'еуропа', 'южная европа', 'италия', 'рим', 'ватикан', 'флоренция', 'ницца', 'монако', 'испания', 'барселона', 'франция']
   }
 ];
 
@@ -51,7 +58,7 @@ export default function Tours({ onOpenKaspiPay }) {
     // Filter by Category tabs
     if (selectedCategory !== 'all') {
       if (selectedCategory === 'europe') {
-        tours = tours.filter(t => t.id === 'iceland' || t.id === 'uk');
+        tours = tours.filter(t => t.id === 'iceland' || t.id === 'uk' || t.id === 'south-europe');
       } else if (selectedCategory === 'asia') {
         tours = tours.filter(t => t.id === 'asia' || t.id === 'asia-east');
       } else if (selectedCategory === 'americas') {

@@ -11,6 +11,7 @@ const ITEMS_LIST = [
   { id: 'usa', price: 2900000, type: 'tour' },
   { id: 'asia-east', price: 1590000, type: 'tour' },
   { id: 'uk', price: 1490000, type: 'tour' },
+  { id: 'south-europe', price: 1500000, type: 'tour' },
   // Visas
   { id: 'usa-v', price: 140000, type: 'visa' },
   { id: 'uk-v', price: 140000, type: 'visa' },
